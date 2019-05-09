@@ -29,3 +29,6 @@ CloudFront(distribute static and dynamic web content)
 VPN
 
 Route 53(DNS)
+
+## Analytics:
+Kinesis (real-time video processing or batch-oriented video analytics)
