@@ -9,10 +9,19 @@
 
 5. create a user, e.g. adminatrator with lambda function access
 6. store the access key and secret key for the usage of credentials
+
+make sure you have updated the below:
+
+`public class AwsKeyPair {`
+
+  `public static final String key = "something";`
+
+  `public static final String secret = "something";`
+
+
 7. In a nutshell, code as below:
 
-`AWSLambda lambda =
-        AWSLambdaClientBuilder.standard().withCredentials(AwsKeyPair.credentials).build();`
+    `AWSLambda lambda = AWSLambdaClientBuilder.standard().withCredentials(AwsKeyPair.credentials).build();`
 
     `InvokeRequest request = new InvokeRequest();
     request
