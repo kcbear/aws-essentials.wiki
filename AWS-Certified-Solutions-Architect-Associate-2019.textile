@@ -1,0 +1,266 @@
+Course Outline
+CHAPTER 1
+Introduction
+17:23
+Introduction
+01:27
+The Exam Blue Print
+05:09
+Why Should I Learn AWS?
+10:47
+CHAPTER 2
+AWS - 10,000 Foot Overview
+25:17
+The History Of AWS
+06:52
+AWS - 10,000 Foot Overview
+15:09
+How To Sign Up To AWS.
+03:16
+10,000 Foot Overview Quiz
+00:00
+CHAPTER 3
+Identity Access Management & S3
+02:09:50
+IAM 101
+04:34
+IAM Lab
+17:35
+Create A Billing Alarm
+1 MONTH AGO
+UPDATED
+04:51
+S3 101
+17:43
+Let's Create An S3 Bucket
+1 MONTH AGO
+UPDATED
+08:54
+S3 Security And Encryption
+05:07
+S3 Version Control
+08:31
+S3 Lifecycle Management and Glacier
+03:55
+Cross Region Replication
+06:42
+Transfer Acceleration
+02:47
+CloudFront Overview
+05:08
+CloudFront Lab
+07:21
+Snowball Overview
+04:57
+Snowball Lab
+08:34
+Storage Gateway
+10:25
+Identity Access Management & S3 Summary
+12:46
+Identity Access Management & S3 Quiz
+00:00
+CHAPTER 4
+EC2
+02:35:34
+EC2 101
+14:27
+Let's Get Our Hands Dirty With EC2 - Part 1
+18:56
+Let's Get Our Hands Dirty With EC2 - Part 2
+06:06
+Security Groups Basics
+10:02
+EBS 101
+03:41
+Volumes & Snapshots
+1 MONTH AGO
+UPDATED
+17:08
+AMI Types (EBS vs Instance Store)
+07:20
+Encrypted Root Device Volumes & Snapshots
+06:22
+CloudWatch 101
+04:47
+CloudWatch Lab
+08:28
+The AWS Command Line
+07:57
+Using IAM Roles With EC2
+05:20
+Using Boot Strap Scripts
+06:15
+EC2 Instance Meta Data
+04:17
+Elastic File System
+11:57
+EC2 Placement Groups
+06:31
+EC2 Summary
+16:00
+EC2 Quiz
+00:00
+CHAPTER 5
+Databases On AWS
+01:07:13
+Databases 101
+11:40
+Let's Create An RDS Instance
+13:21
+RDS Backups, Multi-AZ & Read Replicas
+1 MONTH AGO
+UPDATED
+07:25
+RDS Backups, Multi-AZ & Read Replicas - Lab
+1 MONTH AGO
+UPDATED
+08:04
+DynamoDB
+03:52
+Redshift
+06:33
+Aurora
+07:14
+Elasticache
+1 MONTH AGO
+UPDATED
+03:17
+Databases Summary
+1 MONTH AGO
+UPDATED
+05:47
+Databases On AWS Quiz
+00:00
+CHAPTER 6
+Route53
+58:59
+DNS 101
+13:56
+Route53 - Register A Domain Name Lab
+07:46
+Route53 Routing Policies Available On AWS
+00:39
+Simple Routing Policy Lab
+03:29
+Weighted Routing Policy Lab
+07:07
+Latency Routing Policy
+04:39
+Failover Routing Policy
+04:03
+Geolocation Routing Policy
+04:57
+Geoproximity Routing Policy (Traffic Flow Only)
+03:02
+Multivalue Answer
+04:03
+Route53 Summary
+05:18
+Route 53 Quiz
+00:00
+CHAPTER 7
+VPCs
+01:41:41
+Introduction To VPCs
+1 MONTH AGO
+UPDATED
+12:11
+Build A Custom VPC - Part 1
+20:27
+Build A Custom VPC - Part 2
+06:08
+Network Address Translation (NAT)
+13:01
+Access Control Lists (ACL)
+1 MONTH AGO
+UPDATED
+14:06
+Custom VPCs and ELBs
+02:19
+VPC Flow Logs
+05:23
+Bastions
+03:34
+Direct Connect
+03:39
+VPC End Points
+11:03
+Summary
+09:50
+VPCs Quiz
+00:00
+CHAPTER 8
+HA Architecture
+01:56:52
+Load Balancers Theory
+06:05
+Load Balancers And Health Checks Lab
+15:43
+Advanced Load Balancer Theory
+07:03
+Autoscaling Groups Lab
+08:19
+HA Architecture
+06:22
+HA Word Press Site
+10:31
+Setting Up EC2
+21:24
+Adding Resilience And Autoscaling
+20:09
+Cleaning Up
+04:12
+CloudFormation
+06:17
+Elastic Beanstalk
+05:20
+HA Summary
+05:27
+HA Architecture Quiz
+00:00
+CHAPTER 9
+Applications
+57:19
+SQS
+09:59
+SWF
+05:48
+SNS
+04:05
+Elastic Transcoder
+02:35
+API Gateway
+09:43
+Kinesis
+09:08
+Web Identity Federation & Cognito
+07:23
+Summary
+08:38
+Applications Quiz
+00:00
+CHAPTER 10
+Serverless
+48:25
+Lambda Concepts
+13:31
+Let's Build A Serverless Webpage
+14:12
+Let's Build An Alexa Skill
+16:57
+Summary
+03:45
+Serverless Quiz
+00:00
+CHAPTER 11
+Good Luck!
+04:55
+Good Luck & How To Book Your Exam
+03:29
+Thank You and Next Steps
+01:26
+Challenge Quiz 1
+00:00
+Challenge Quiz 2
+00:00
