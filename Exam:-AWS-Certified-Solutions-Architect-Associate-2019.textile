@@ -57,6 +57,9 @@ YES able to communicate each other
 @Default Limit of number of VPC in a region?
 5!
 
+@Max/min size of VPC, CIDR block?
+16/28
+
 @EC2 in a VPC with EIP, when EC2 stop...?
 EIP STILL associate the instance! (BUT de-asso in Classic EC2 network)
 Instance store data is lost but EBS data is STILL there
