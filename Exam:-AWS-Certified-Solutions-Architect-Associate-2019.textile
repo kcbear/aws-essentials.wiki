@@ -1,8 +1,16 @@
 @How to buffer up data in design?
-SQS
+SQS -> intermediate buffering -> PULL model from app
 input -> Kinesis Data stream, create intermediate sharding, -> S3
 input -> Kinesis Firehose, no storage, -> S3
-EMR is not able to stream data/ Transient EMR & EMR
+EMR is not able to stream data. Also, Transient EMR & EMR
+SNS -> topic -> PUSH model to APP -> fan out -> SQS topics subscribe and pull by apps 
+
+@To process limitless stream of data in-flight?
+AWS Kinesis Data Stream/large data stream/process data in the stream
+-Wrong! AWS Kinesis Firehose save stream to AWS storage-
+
+@Service to detect unused permission/abnormalities?
+Cloud trail -> S3 -> Lambda/process logic
 
 @What are features of EBS?
 Stored data replicated within an AZ
@@ -36,6 +44,9 @@ object with prefix
 Enable server access log
 -Wrong!! Create IAM bucket policy-
 
+
+
+
 @How to grant user full EC2 permissions?
 assign managed policy, "EC2FullAccess" to the group having IAM user
 create a policy that grants "EC2:* actions on all resources" to IAM user
@@ -45,6 +56,15 @@ YES able to communicate each other
 
 @Default Limit of number of VPC in a region?
 5!
+
+@EC2 in a VPC with EIP, when EC2 stop...?
+EIP STILL associate the instance! (BUT de-asso in Classic EC2 network)
+Instance store data is lost but EBS data is STILL there
+
+@DynamoDB statements...?
+1. local secondary index 1 and only 1 and be created during table creation
+2. global secondary index/many/after table is created
+
 
 @EC2 in a VPC, with default security group
 1. EC2 instances can see each other in the same default security group
@@ -98,3 +118,27 @@ Encrypted data key -> get back plaintext key
 
 @What is a AZ?
 multiple discrete data centre with redundant power and networking
+
+@Why launch configuration is decoupled from Auto Scaling Group?
+1. no disruption to Auto scaling group
+2. roll out patch and managed by auto scaling group
+3. allow u to change security group of the instance without changing to auto scaling group
+
+@Minium for launch config?
+EC2, AMI, ???
+
+@Feature of enhanced networking?
+1. larger PPS
+2. less jitter
+3. lower latency
+
+@ELB connection draining, de-register or unhealthy target?
+0. 300 seconds wait time by default
+1. keep connection open but stop new request and attempt to complete in-flight requests
+2. redirect user to user-defined error page
+
+@ELB health check?
+1. ping
+2. page request
+3. connection attempt
+-WRONG. EC2 Instance status check!-
