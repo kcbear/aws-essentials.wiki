@@ -1,100 +1,100 @@
-How to buffer up data in design?
+@How to buffer up data in design?
 SQS
 input -> Kinesis Data stream, create intermediate sharding, -> S3
 input -> Kinesis Firehose, no storage, -> S3
 EMR is not able to stream data/ Transient EMR & EMR
 
-What are features of EBS?
+@What are features of EBS?
 Stored data replicated within an AZ
 Volume encryption transparent to workloand
 
-how many EC2 node per AWS account?
+@how many EC2 node per AWS account?
 20, 100?
 
-how many S3 bucket per AWS account?
+@how many S3 bucket per AWS account?
 100?
 
-Default/MAX retention for SQS?
+@Default/MAX retention for SQS?
 4/14 days! 
 
-Default/Max visibility timeout for SQS?
+@Default/Max visibility timeout for SQS?
 30 sec/12 hours
 
-Max execution time/idle time limit for SWF?
+@Max execution time/idle time limit for SWF?
 1 year!
 
-Workflow history retention for SWF?
+@Workflow history retention for SWF?
 90 days
 
-S3 bucket restrict policy?
+@S3 bucket restrict policy?
 IP range
 AWS account
 object with prefix
 -Wrong! Country of origin-
 
-How to know who and from where access your S3 data?
+@How to know who and from where access your S3 data?
 Enable server access log
 -Wrong!! Create IAM bucket policy-
 
-How to grant user full EC2 permissions?
+@How to grant user full EC2 permissions?
 assign managed policy, "EC2FullAccess" to the group having IAM user
 create a policy that grants "EC2:* actions on all resources" to IAM user
 
-Default behaviour of subnets in a VPC?
+@Default behaviour of subnets in a VPC?
 YES able to communicate each other
 
-Default Limit of number of VPC in a region?
+@Default Limit of number of VPC in a region?
 5!
 
-EC2 in a VPC, with default security group
+@EC2 in a VPC, with default security group
 1. EC2 instances can see each other in the same default security group
 2. no inbound
 3. all outbound
 
-ELB only allow CROSS-ZONE LB, no cross-REGION and..?
+@ELB only allow CROSS-ZONE LB, no cross-REGION and..?
 if no cross-zone enabled, say subnet of zone 1, 2. each having 50% traffic and divided among the instances within
 if yes, all instances sharing the traffic and each zone will have different weight of traffic depends on no. instances
 
 
-RDS support product?
+@RDS support product?
 Amazon Aurora, PostgreSQL, MySQL, MariaDB, 
 Oracle Database (BYOL and license included), and SQL Server (license included)
 
-DB security group default?
+@DB security group default?
 no access by default
 
-Beanstalk environment tier for back ground process?
+@Beanstalk environment tier for back ground process?
 Worker!
 
-Best practice to manage IAM user access key?
+@Best practice to manage IAM user access key?
 use different access key for different app
 rotate access key
 MFA
 
-IAM to deny root account access?
-False
+@IAM policy to deny root account access?
+False!
 
-How CloudFront distribution help a S3 static content and app server dynamic content?
+@How CloudFront distribution help a S3 static content and app server dynamic content?
 Multiple origin (where is you data from)
 Multiple cache behaviour
 
-How CloudFront distribution set as a private content?
+@How CloudFront distribution set as a private content?
 Origin access identifier
 signed URL
 
-DNS response >512KB?
+@DNS response >512KB?
 use TCP
 
-DNS primarily Protocal?
+@DNS primarily Protocal?
 use UDP
 
-Failure of decrypt ciphertext with KMS?
+@Failure of decrypt ciphertext with KMS?
 plaintext is altered
 
-Cryptographic method used in AWS KMS encrypt data?
+@Cryptographic method used in AWS KMS encrypt data?
 Envelope encryption!
 KMS -> text key -> CMK+text key = plaintext key -> plaintext key encrypts data -> encrypted data & key
 Encrypted data key -> get back plaintext key
 
-What is a AZ?
+@What is a AZ?
 multiple discrete data centre with redundant power and networking
