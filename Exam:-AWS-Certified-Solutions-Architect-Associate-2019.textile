@@ -57,8 +57,8 @@ YES able to communicate each other
 @Default Limit of number of VPC in a region?
 5!
 
-@Max/min size of VPC, CIDR block?
-16/28
+@Max/min size of VPC, CIDR block. IP reserved by AWS?
+16/28. first 4 and last 1 (.255 as not support broadcast)
 
 @EC2 in a VPC with EIP, when EC2 stop...?
 EIP STILL associate the instance! (BUT de-asso in Classic EC2 network)
@@ -68,6 +68,9 @@ Instance store data is lost but EBS data is STILL there
 1. local secondary index 1 and only 1 and be created during table creation
 2. global secondary index/many/after table is created
 
+@DynamoDB to retrieve data from a single item?
+Query operation/ from primary key/partition
+-WRONG! Search operation/Scan is all paritions in whole table-
 
 @EC2 in a VPC, with default security group
 1. EC2 instances can see each other in the same default security group
@@ -127,8 +130,9 @@ multiple discrete data centre with redundant power and networking
 2. roll out patch and managed by auto scaling group
 3. allow u to change security group of the instance without changing to auto scaling group
 
-@Minium for launch config?
-EC2, AMI, ???
+@Minium/optional elements for launch config?
+Config Name, EC2 instance type, AMI
+optional: key pair, security group, block device mapping
 
 @Feature of enhanced networking?
 1. larger PPS
@@ -145,3 +149,8 @@ EC2, AMI, ???
 2. page request
 3. connection attempt
 -WRONG. EC2 Instance status check!-
+
+@Basic/Detailed Cloth watch
+1. time interval: 5min/1min
+2. Metrics: Hypervisor detail e.g. CPU/Disk IO/Network IO
+-WRONG! Memory of OS require cloudwatch agent to log into file-
