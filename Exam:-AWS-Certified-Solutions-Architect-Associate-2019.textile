@@ -17,10 +17,10 @@ Stored data replicated within an AZ
 Volume encryption transparent to workloand
 
 @how many EC2 node per AWS account?
-20, 100?
+20 default
 
 @how many S3 bucket per AWS account?
-100?
+100 default
 
 @Default/MAX retention for SQS?
 4/14 days! 
