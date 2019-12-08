@@ -73,6 +73,23 @@ YES able to communicate each other
 EIP STILL associate the instance! (BUT de-asso in Classic EC2 network)
 Instance store data is lost but EBS data is STILL there
 
+@EBS HDD class?
+SSD: gp2 < io1
+HDD: sc1 (cold) < throughput optimised (st1) 
+
+@RDS HDD class?
+gp2
+io1
+Magnetic: lesser maximum amount of storage allowed
+
+@S3 storage class?
+https://aws.amazon.com/s3/storage-classes/
+
++------Availability---+
+99.99%                           < 99.9%             < 99.5% 
+S3 standard/Glacier/Deep Archive < S3 IA/Intelligent < S3 1Zone IA
++---------------------+
+
 @DynamoDB statements...?
 1. local secondary index 1 and only 1 and be created during table creation
 2. global secondary index/many/after table is created
@@ -187,7 +204,7 @@ Restrict network access using security groups.
 Restrict network access using a network Access Control List (ACL). 
 
 @Storage gateway... AWS Storage Gateway Gateway-Stored vs -Cached volumes 
-???
+AWS Storage Gateway allows you to access data in Amazon S3 locally, with the Gateway-Cached volume configuration allowing you to expand a relatively small amount of local storage into Amazon S3.
 
 @Security group model?
 Small number of Rule takes the precedence? 
@@ -196,10 +213,6 @@ By default, all requests are denied.
 explicit allow overrides the default.
 explicit deny overrides any allows. 
 
-@EBS HDD class?
-gp2 < st1 < Cold 
-
-@Magnetic disk for EFS????
 
 @Which resource record set would not be allowed for the hosted zone example.com
 www.example.ca
