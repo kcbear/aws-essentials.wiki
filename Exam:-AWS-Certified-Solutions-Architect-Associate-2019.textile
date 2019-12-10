@@ -311,7 +311,19 @@ AWS Storage Gateway allows you to access data in Amazon S3 locally, with the Gat
 +-------------------------------------------------------------------------------------+
 
 @Security group model?
+There is no DENY rule
+
++-------------------------------------------------------------------------------------+
+
+@NACL?
 Small number of Rule takes the precedence? 
+We evaluate the rules in order, starting with the lowest numbered rule
+As soon as a rule matches traffic, it's applied regardless of any higher-numbered rule that might contradict it.
+The default network ACL is configured to allow all traffic to flow in and out of the subnets with which it is associated.
+
++-------------------------------------------------------------------------------------+
+
+@IAM provides the infrastructure necessary to control authentication and authorization for your account?
 Deny > Allow > Default
 By default, all requests are denied.
 explicit allow overrides the default.
