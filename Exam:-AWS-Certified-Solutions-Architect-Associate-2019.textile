@@ -84,7 +84,15 @@ Enable server access log
 
 +-------------------------------------------------------------------------------------+
 
-Which encryption algorithm is used by Amazon Simple Storage Service (Amazon S3) to encrypt data at rest with Service-Side Encryption (SSE)? 
+@What must be done to host a static website in an Amazon Simple Storage Service (Amazon S3) bucket? (Choose 3 answers)
+Answer(s): normally you also set a friendly CNAME to the bucket URL. Amazon S3 does not support FTP transfers, and HTTP does not need to be enabled.
+Configure the bucket for static hosting and specify an index and error document.
+Create a bucket with the same name as the website.
+Make the objects in the bucket world-readable.
+- Wrong! Enable HTTP on the bucket. -
++-------------------------------------------------------------------------------------+
+
+@Which encryption algorithm is used by Amazon Simple Storage Service (Amazon S3) to encrypt data at rest with Service-Side Encryption (SSE)? 
 (AES)-256 
 
 +-------------------------------------------------------------------------------------+
@@ -166,7 +174,12 @@ if yes, all instances sharing the traffic and each zone will have different weig
 
 @RDS support product?
 Amazon Aurora, PostgreSQL, MySQL, MariaDB, 
-Oracle Database (BYOL and license included), and SQL Server (license included)
+Oracle Database (BYOL and license included)
+SQL Server (license included)
++-------------------------------------------------------------------------------------+
+
+@Which Amazon RDS database engines support read replicas? 
+MySQL, MariaDB, PostgreSQL and Oracle as well as Amazon Aurora
 
 +-------------------------------------------------------------------------------------+
 
@@ -350,3 +363,43 @@ While AWS manages security of the cloud, security in the cloud is the responsibi
 
 +-------------------------------------------------------------------------------------+
 
+@ Memcached of Elastic Cache, horizontal scaling, how to minimize the amount of changes required when a scaling event occurs?
+use Auto Discovery in Client side
+-Wrong! ELB is not applicable-
++-------------------------------------------------------------------------------------+
+
+@What are the different hosted zones that can be created in Amazon Route 53?
+Answer(s): B Using Amazon Route 53, you can create two types of hosted zones: 
+public hosted zones and private hosted zones. 
+1. Public hosted zone 
+- 2. Global hosted zone -
+3. Private hosted zone 
+
++-------------------------------------------------------------------------------------+
+@Which of the following is the Amazon side of VPC connection? 
+A VPG is the Amazon side of a VPN connection. 
+- Wrong! A CGW is the customer side of a VPN connection -
+- Wrong! IGW connects a network to the Internet. -
+
+
++-------------------------------------------------------------------------------------+
+@Which of the following Elastic Load Balancing options ensure that the load balancer determines which cipher is used for a Secure Sockets Layer (SSL) connection?
+Server Order Preference
+
+Answer(s): D Elastic Load Balancing supports the Server Order Preference option for negotiating connections between a client and a load balancer. During the SSL connection negotiation process, the client and the load balancer present a list of ciphers and protocols that they each support, in order of preference. By default, the first cipher on the client's list that matches any one of the load balancer's ciphers is selected for the SSL connection. 
+
+If the load balancer is configured to support Server Order Preference, then the load balancer selects the first cipher in its list that is in the client's list of ciphers. This ensures that the load balancer determines which cipher is used for SSL connection. 
+
+If you do not enable Server Order Preference, the order of ciphers presented by the client is used to negotiate connections between the client and the load balancer.
+-Client Server Cipher Suite-
+-Server Cipher Only-
+-First Server Cipher-
+ 
+
++-------------------------------------------------------------------------------------+
+@You have a workload that requires 1 TB of durable block storage at 1,500 IOPS during normal use. Every night there is an Extract, Transform, Load (ETL) task that requires 3,000 IOPS for 15 minutes. What is the most appropriate volume type for this workload?
+
+Use a general-purpose SSD volume.
+- Wrong!Use a Provisioned IOPS SSD volume at 3,000 IOPS.-
+
+Answer(s): A short period of heavy traffic is exactly the use case for the bursting nature of general-purpose SSD volumes-the rest of the day is more than enough time to build up enough IOPS credits to handle the nightly task. Instance stores are not durable, magnetic volumes cannot provide enough IOPS, and to set up a Provisioned IOPS SSD volume to handle the peak would mean spending money for more IOPS than you need.
