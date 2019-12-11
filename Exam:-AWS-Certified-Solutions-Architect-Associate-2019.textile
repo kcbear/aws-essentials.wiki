@@ -89,7 +89,7 @@ Answer(s): normally you also set a friendly CNAME to the bucket URL. Amazon S3 d
 Configure the bucket for static hosting and specify an index and error document.
 Create a bucket with the same name as the website.
 Make the objects in the bucket world-readable.
-- Wrong! Enable HTTP on the bucket. -
+-Wrong! Enable HTTP on the bucket. -
 +-------------------------------------------------------------------------------------+
 
 @Which encryption algorithm is used by Amazon Simple Storage Service (Amazon S3) to encrypt data at rest with Service-Side Encryption (SSE)? 
@@ -372,14 +372,14 @@ use Auto Discovery in Client side
 Answer(s): B Using Amazon Route 53, you can create two types of hosted zones: 
 public hosted zones and private hosted zones. 
 1. Public hosted zone 
-- 2. Global hosted zone -
+-2. Global hosted zone -
 3. Private hosted zone 
 
 +-------------------------------------------------------------------------------------+
 @Which of the following is the Amazon side of VPC connection? 
 A VPG is the Amazon side of a VPN connection. 
-- Wrong! A CGW is the customer side of a VPN connection -
-- Wrong! IGW connects a network to the Internet. -
+-Wrong! A CGW is the customer side of a VPN connection-
+-Wrong! IGW connects a network to the Internet.-
 
 
 +-------------------------------------------------------------------------------------+
@@ -400,6 +400,6 @@ If you do not enable Server Order Preference, the order of ciphers presented by 
 @You have a workload that requires 1 TB of durable block storage at 1,500 IOPS during normal use. Every night there is an Extract, Transform, Load (ETL) task that requires 3,000 IOPS for 15 minutes. What is the most appropriate volume type for this workload?
 
 Use a general-purpose SSD volume.
-- Wrong!Use a Provisioned IOPS SSD volume at 3,000 IOPS.-
+-Wrong!Use a Provisioned IOPS SSD volume at 3,000 IOPS.-
 
 Answer(s): A short period of heavy traffic is exactly the use case for the bursting nature of general-purpose SSD volumes-the rest of the day is more than enough time to build up enough IOPS credits to handle the nightly task. Instance stores are not durable, magnetic volumes cannot provide enough IOPS, and to set up a Provisioned IOPS SSD volume to handle the peak would mean spending money for more IOPS than you need.
