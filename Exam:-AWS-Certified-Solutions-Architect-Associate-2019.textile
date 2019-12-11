@@ -34,6 +34,15 @@ Stored data replicated within an AZ
 Volume encryption transparent to workload
 
 +-------------------------------------------------------------------------------------+
+@Unencrypted EBS volume and to be encrypted?
+Create a new Amazon EBS volume with encryption enabled.
+
+Attach an Amazon EBS volume with encryption enabled to the instance that hosts the data, then migrate the data to the encryption-enabled Amazon EBS volume.
+
+Copy the data from the unencrypted Amazon EBS volume to the Amazon EBS volume with encryption enabled. 
+-Wrong! Modify the existing Amazon EBS volume properties to enable encryption.-
+
++-------------------------------------------------------------------------------------+
 
 @VPC limit in a region?
 5
