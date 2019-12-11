@@ -383,6 +383,15 @@ A VPG is the Amazon side of a VPN connection.
 
 
 +-------------------------------------------------------------------------------------+
+@Items create by default after VPC?
+Route table
+NACL
+Security Group
+-Subnet-
+-Internet Gateway-
+-NAT Gateway-
+
++-------------------------------------------------------------------------------------+
 @Which of the following Elastic Load Balancing options ensure that the load balancer determines which cipher is used for a Secure Sockets Layer (SSL) connection?
 Server Order Preference
 
