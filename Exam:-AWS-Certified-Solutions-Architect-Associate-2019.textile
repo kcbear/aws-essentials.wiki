@@ -394,7 +394,6 @@ If you do not enable Server Order Preference, the order of ciphers presented by 
 -Client Server Cipher Suite-
 -Server Cipher Only-
 -First Server Cipher-
- 
 
 +-------------------------------------------------------------------------------------+
 @You have a workload that requires 1 TB of durable block storage at 1,500 IOPS during normal use. Every night there is an Extract, Transform, Load (ETL) task that requires 3,000 IOPS for 15 minutes. What is the most appropriate volume type for this workload?
@@ -403,3 +402,12 @@ Use a general-purpose SSD volume.
 -Wrong!Use a Provisioned IOPS SSD volume at 3,000 IOPS.-
 
 Answer(s): A short period of heavy traffic is exactly the use case for the bursting nature of general-purpose SSD volumes-the rest of the day is more than enough time to build up enough IOPS credits to handle the nightly task. Instance stores are not durable, magnetic volumes cannot provide enough IOPS, and to set up a Provisioned IOPS SSD volume to handle the peak would mean spending money for more IOPS than you need.
+
+
++-------------------------------------------------------------------------------------+
+@What properties of an VPC must be specified at the time of creation (choose 2)
+CIDR block representing IP address range
+Region for the VPC
+-Wrong! One or more subnets for the VPC-
+
+Answer(s): A, C. The CIDR block is specified upon creation and cannot be changed. An Amazon VPC is associated with exactly one region which must be specified upon creation. You can add a subnet to an Amazon VPC any time after it has been created, provided its address range falls within the Amazon VPC CIDR block and does not overlap with the address range of any existing CIDR block. You can set up peering relationships between Amazon VPCs after they have been created.
