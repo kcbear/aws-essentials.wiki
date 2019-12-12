@@ -54,7 +54,7 @@ Copy the data from the unencrypted Amazon EBS volume to the Amazon EBS volume wi
 +-------------------------------------------------------------------------------------+
 
 @how many EC2 node per AWS account?
-20 default
+20 per region by default
 
 +-------------------------------------------------------------------------------------+
 
@@ -92,6 +92,10 @@ IP range
 AWS account
 object with prefix
 -Wrong! Country of origin-
+
++-------------------------------------------------------------------------------------+
+@Upload huge volume of files to S3 and the best way is?
+ID with Hexadecimal hash prefix
 
 +-------------------------------------------------------------------------------------+
 
@@ -176,13 +180,6 @@ S3 standard/Glacier/Deep Archive < S3 IA/Intelligent < S3 1Zone IA
 @DynamoDB to retrieve data from a single item?
 Query operation/ from primary key/partition
 -WRONG! Search operation/Scan is all partitions in whole table-
-
-+-------------------------------------------------------------------------------------+
-
-@EC2 in a VPC, with default security group
-1. EC2 instances can see each other in the same default security group
-2. no inbound
-3. all outbound
 
 +-------------------------------------------------------------------------------------+
 
@@ -346,11 +343,18 @@ AWS Storage Gateway allows you to access data in Amazon S3 locally, with the Gat
 
 +-------------------------------------------------------------------------------------+
 
+@EC2 in a VPC, with default security group
+1. EC2 instances can see each other in the same default security group
+2. no inbound traffic to access the EC2 instance
+3. all outbound
++-------------------------------------------------------------------------------------+
+
 @Security group model?
 There is no DENY rule
 
 Default Security group:
 Allows all inbound traffic from other instances associated with the default security group
+No inbound traffic access the instance
 Allows all outbound traffic from the instance
 
 Custom Security group default:
@@ -445,7 +449,6 @@ Use a general-purpose SSD volume.
 
 Answer(s): A short period of heavy traffic is exactly the use case for the bursting nature of general-purpose SSD volumes-the rest of the day is more than enough time to build up enough IOPS credits to handle the nightly task. Instance stores are not durable, magnetic volumes cannot provide enough IOPS, and to set up a Provisioned IOPS SSD volume to handle the peak would mean spending money for more IOPS than you need.
 
-
 +-------------------------------------------------------------------------------------+
 @What properties of an VPC must be specified at the time of creation (choose 2)
 CIDR block representing IP address range
@@ -453,3 +456,60 @@ Region for the VPC
 -Wrong! One or more subnets for the VPC-
 
 Answer(s): A, C. The CIDR block is specified upon creation and cannot be changed. An Amazon VPC is associated with exactly one region which must be specified upon creation. You can add a subnet to an Amazon VPC any time after it has been created, provided its address range falls within the Amazon VPC CIDR block and does not overlap with the address range of any existing CIDR block. You can set up peering relationships between Amazon VPCs after they have been created.
+
++-------------------------------------------------------------------------------------+
+@DNS record?
+TXT: Human readable info about server, network... of a host
+PTR: ip address to domain name
+AAAArecord: IPv6
+AArecord: IPv4
+Arecord: ELB/ARN/AWS stuff
+CNAME
+MX: mail
+SPF: avoid mail spoofing
+
++-------------------------------------------------------------------------------------+
+@AWS KMS, never leave as unencrypted?
+CMK
+-Wrong!AWS KMS data key-
+
++-------------------------------------------------------------------------------------+
+@AWS most recent signature version
+Signature version 4
+
++-------------------------------------------------------------------------------------+
+@Which of the following are based on temporary security tokens? (Choose 2 answers)
+Amazon EC2 roles
+Federation identifies from other source via temp token
+-Wrong! MFA is TOTP-
+ 
+Answer(s): A, D. Amazon EC2 roles provide a temporary token to applications running on the instance; federation maps policies to identities from other sources via temporary tokens.
+
++-------------------------------------------------------------------------------------+
+@IAM policy?
+1. global
+2. Authorization on already authenticated principal
+3. Action
+4. Service
+
++-------------------------------------------------------------------------------------+
+@Multi-AZ RDS failover?
+1. no action, will failover automatically
+2. manual fail over is possible. restart the primary and force to secondary
+
++-------------------------------------------------------------------------------------+
+@RDS to accomodate loading without architecture change?
+1. vertical upgrade instance
+2. read replica
+3. upgrade from magnetic HDD to  general SSD/IOPS
+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------+
