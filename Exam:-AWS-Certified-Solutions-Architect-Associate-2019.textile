@@ -95,7 +95,7 @@ object with prefix
 
 +-------------------------------------------------------------------------------------+
 @Upload huge volume of files to S3 and the best way is?
-ID with Hexadecimal hash prefix
+ID with Hexadecimal hash prefix for more distributed storage and faster access
 
 +-------------------------------------------------------------------------------------+
 
@@ -202,7 +202,7 @@ MySQL, MariaDB, PostgreSQL and Oracle as well as Amazon Aurora
 
 +-------------------------------------------------------------------------------------+
 
-@DB security group default?
+@RDS DB security group default?
 no access by default
 
 +-------------------------------------------------------------------------------------+
@@ -220,7 +220,7 @@ MFA
 +-------------------------------------------------------------------------------------+
 
 @Which feature of AWS is designed to permit calls to the platform from an Amazon Elastic Compute Cloud (Amazon EC2) instance without needing access keys placed on the instance? 
-An instance profile is a container for an IAM role that you can use to pass role information to an Amazon EC2 instance when the instance starts. 
+An instance profile, is a container for an IAM role that you can use to pass role information to an Amazon EC2 instance when the instance starts. 
 
 +-------------------------------------------------------------------------------------+
 
@@ -247,10 +247,11 @@ Multiple cache behaviour
 +-------------------------------------------------------------------------------------+
 
 @What origin servers are supported by Amazon CloudFront?
--WRONG! Amazon Route 53 Hosted Zone-
 Amazon Simple Storage Service (Amazon S3) bucket
 HTTP server running on Amazon Elastic Compute Cloud (Amazon EC2) 
 HTTP Server running on premise!
+-WRONG! Amazon Route 53 Hosted Zone-
+
 
 Amazon CloudFront can use an Amazon S3 bucket or any HTTP server, whether or not it is running in Amazon EC2. A Route 53 Hosted Zone is a set of DNS resource records, while an Auto Scaling Group launches or terminates Amazon EC2 instances automatically. Neither can be specified as an origin server for a distribution. 
 
@@ -382,11 +383,6 @@ explicit deny overrides any allows.
 
 +-------------------------------------------------------------------------------------+
 
-@Which resource record set would not be allowed for the hosted zone example.com
-www.example.ca
-
-+-------------------------------------------------------------------------------------+
-
 @How can you connect to a new Linux instance using SSH? 
 -WRONG! Using a certificate-
 Using the private half of the instance's key pair 
@@ -404,14 +400,6 @@ While AWS manages security of the cloud, security in the cloud is the responsibi
 @ Memcached of Elastic Cache, horizontal scaling, how to minimize the amount of changes required when a scaling event occurs?
 use Auto Discovery in Client side
 -Wrong! ELB is not applicable-
-+-------------------------------------------------------------------------------------+
-
-@What are the different hosted zones that can be created in Amazon Route 53?
-Answer(s): B Using Amazon Route 53, you can create two types of hosted zones: 
-public hosted zones and private hosted zones. 
-1. Public hosted zone 
--2. Global hosted zone -
-3. Private hosted zone 
 
 +-------------------------------------------------------------------------------------+
 @Which of the following is the Amazon side of VPC connection? 
@@ -444,8 +432,8 @@ If you do not enable Server Order Preference, the order of ciphers presented by 
 +-------------------------------------------------------------------------------------+
 @You have a workload that requires 1 TB of durable block storage at 1,500 IOPS during normal use. Every night there is an Extract, Transform, Load (ETL) task that requires 3,000 IOPS for 15 minutes. What is the most appropriate volume type for this workload?
 
-Use a general-purpose SSD volume.
--Wrong!Use a Provisioned IOPS SSD volume at 3,000 IOPS.-
+Use a general-purpose SSD volume, burst rate at 3000 IOPS
+-Wrong!Use a Provisioned IOPS SSD volume at max 16000 IOPS.-
 
 Answer(s): A short period of heavy traffic is exactly the use case for the bursting nature of general-purpose SSD volumes-the rest of the day is more than enough time to build up enough IOPS credits to handle the nightly task. Instance stores are not durable, magnetic volumes cannot provide enough IOPS, and to set up a Provisioned IOPS SSD volume to handle the peak would mean spending money for more IOPS than you need.
 
@@ -458,13 +446,27 @@ Region for the VPC
 Answer(s): A, C. The CIDR block is specified upon creation and cannot be changed. An Amazon VPC is associated with exactly one region which must be specified upon creation. You can add a subnet to an Amazon VPC any time after it has been created, provided its address range falls within the Amazon VPC CIDR block and does not overlap with the address range of any existing CIDR block. You can set up peering relationships between Amazon VPCs after they have been created.
 
 +-------------------------------------------------------------------------------------+
+
+@What are the different hosted zones that can be created in Amazon Route 53?
+Answer(s): B Using Amazon Route 53, you can create two types of hosted zones: 
+public hosted zones and private hosted zones. 
+1. Public hosted zone 
+-2. Global hosted zone -
+3. Private hosted zone 
+
++-------------------------------------------------------------------------------------+
+
+@Which resource record set would not be allowed for the hosted zone example.com
+www.example.ca
+
++-------------------------------------------------------------------------------------+
 @DNS record?
 TXT: Human readable info about server, network... of a host
 PTR: ip address to domain name
 AAAArecord: IPv6
 AArecord: IPv4
 Arecord: ELB/ARN/AWS stuff
-CNAME
+CNAME: another domain name
 MX: mail
 SPF: avoid mail spoofing
 
@@ -487,21 +489,21 @@ Answer(s): A, D. Amazon EC2 roles provide a temporary token to applications runn
 
 +-------------------------------------------------------------------------------------+
 @IAM policy?
-1. global
+1. global. -Not Region!-
 2. Authorization on already authenticated principal
 3. Action
-4. Service
+4. Service Name
 
 +-------------------------------------------------------------------------------------+
 @Multi-AZ RDS failover?
 1. no action, will failover automatically
-2. manual fail over is possible. restart the primary and force to secondary
+2. manual fail over is possible. restart the primary and force failover to secondary
 
 +-------------------------------------------------------------------------------------+
 @RDS to accomodate loading without architecture change?
 1. vertical upgrade instance
 2. read replica
-3. upgrade from magnetic HDD to  general SSD/IOPS
+3. upgrade from magnetic HDD to general SSD/provisional IOPS
 
 +-------------------------------------------------------------------------------------+
 +-------------------------------------------------------------------------------------+
