@@ -20,6 +20,8 @@ Use a single domain with multiple workflows. Workflows within separate domains c
 Activity task: activity worker 
 Lambda task
 Decision: decider
+Workflow starter!
+
 +-------------------------------------------------------------------------------------+
 
 @To process limitless stream of data in-flight?
@@ -219,8 +221,9 @@ MFA
 
 +-------------------------------------------------------------------------------------+
 
-@Which feature of AWS is designed to permit calls to the platform from an Amazon Elastic Compute Cloud (Amazon EC2) instance without needing access keys placed on the instance? 
-An instance profile, is a container for an IAM role that you can use to pass role information to an Amazon EC2 instance when the instance starts. 
+@**** Which feature of AWS is designed to permit calls to the platform from an Amazon Elastic Compute Cloud (Amazon EC2) instance without needing access keys placed on the instance? 
+An instance profile, -Wrong! you cannot assign role directly to a EC2 instance-
+is a container for an IAM role that you can use to pass role information to an Amazon EC2 instance when the instance starts. 
 
 +-------------------------------------------------------------------------------------+
 
@@ -506,8 +509,20 @@ Answer(s): A, D. Amazon EC2 roles provide a temporary token to applications runn
 3. upgrade from magnetic HDD to general SSD/provisional IOPS
 
 +-------------------------------------------------------------------------------------+
+@Auto scaling group require element?
+launch config
+desired capacity
+
 +-------------------------------------------------------------------------------------+
+@Amazon EMR
+Apache Hadoop!
+
 +-------------------------------------------------------------------------------------+
+@AWS certification, attestation?
+ISO27001
+SOC1
+PCI DSS Level 1
+-Wrong! no such thing called SOC4- 
 +-------------------------------------------------------------------------------------+
 +-------------------------------------------------------------------------------------+
 +-------------------------------------------------------------------------------------+
