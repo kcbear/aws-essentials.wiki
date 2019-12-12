@@ -12,10 +12,14 @@ Persistent cluster is billed monthly
 
 +-------------------------------------------------------------------------------------+
 
-
 @SWF, multiple workflows interaction?
 Use a single domain with multiple workflows. Workflows within separate domains cannot interact. 
 
++-------------------------------------------------------------------------------------+
+@SWF?
+Activity task: activity worker 
+Lambda task
+Decision: decider
 +-------------------------------------------------------------------------------------+
 
 @To process limitless stream of data in-flight?
@@ -79,6 +83,10 @@ Copy the data from the unencrypted Amazon EBS volume to the Amazon EBS volume wi
 
 +-------------------------------------------------------------------------------------+
 
+@How many nodes for Elastic Cache using Redis?
+1!
+
++-------------------------------------------------------------------------------------+
 @S3 bucket restrict policy?
 IP range
 AWS account
