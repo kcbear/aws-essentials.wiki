@@ -454,7 +454,7 @@ Answer(s): A, C. The CIDR block is specified upon creation and cannot be changed
 Answer(s): B Using Amazon Route 53, you can create two types of hosted zones: 
 public hosted zones and private hosted zones. 
 1. Public hosted zone 
--2. Global hosted zone -
+-2. Global hosted zone-
 3. Private hosted zone 
 
 +-------------------------------------------------------------------------------------+
