@@ -1,7 +1,7 @@
 @How to buffer up data in design?
 SQS -> intermediate buffering -> PULL model from app
 input -> Kinesis Data stream, create intermediate sharding, -> S3
-input -> Kinesis Firehose, no storage, -> S3
+input/S3 -> Kinesis Firehose, no storage -> s3
 EMR is not able to stream data. Also, Transient EMR & EMR
 SNS -> topic -> PUSH model to APP -> fan out -> SQS topics subscribe and pull by apps 
 
