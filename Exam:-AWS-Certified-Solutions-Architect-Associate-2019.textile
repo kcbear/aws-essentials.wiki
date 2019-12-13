@@ -112,7 +112,7 @@ Enable server access log
 Configure the bucket for static hosting and specify an index and error document.
 Create a bucket with the same name as the website.
 Make the objects in the bucket world-readable.
--Wrong! Enable HTTP on the bucket. -
+-Wrong! Enable HTTP on the bucket.-
 
 Answer(s): normally you also set a friendly CNAME to the bucket URL. Amazon S3 does not support FTP transfers, and HTTP does not need to be enabled.
 
