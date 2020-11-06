@@ -78,4 +78,6 @@ chart/values.yaml
 
 
 readinessProbePath: /actuator/health/readiness
+
+
 livenessProbePath: /actuator/health/liveness
